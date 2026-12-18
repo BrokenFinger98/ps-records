@@ -8,12 +8,12 @@ part: "GROUP BY"
 acceptanceRate: 85
 tags: ["implementation"]
 verdict: PASS
-attempts: 1
+attempts: 2
 runCount: 6
-elapsedSec: 63267
-focusedSec: 357
+elapsedSec: 3720469
+focusedSec: 387
 firstSeen: 2026-11-06
-lastSubmit: 2026-11-06
+lastSubmit: 2026-12-18
 ---
 
 # 가격대 별 상품 개수 구하기
@@ -27,6 +27,7 @@ Tags: [implementation](../../tags/implementation.md)
 | # | Time | Verdict | Testcases | Since opened | Focused | Diff |
 |---|---|---|---|---|---|---|
 | 1 | 09:48 | PASS | 1/1 | 17h34m27s | 5m57s | no |
+| 2 | 17:42 | PASS | 1/1 | 1033h27m49s | 6m27s | no |
 
 ## Problem
 
