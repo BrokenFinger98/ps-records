@@ -10,4 +10,4 @@ status: passed
 
 Met 1 of 48, passed 1.
 
-Passed: [홀짝 구분하기](../problems/181944-홀짝-구분하기/README.md)
+Passed: [홀짝 구분하기](../problems/181944-홀짝-구분하기/README.md)
